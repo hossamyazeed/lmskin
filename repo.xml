@@ -1,13 +1,13 @@
 ﻿<?xml version="1.0"?>
 <extensions>
   <plugins>
-    <plugin name="LMSkin" version="0.5.7" creator="hossamyazeed"
+    <plugin name="LMSkin" version="0.5.8" creator="hossamyazeed"
             category="skin" link="https://github.com/hossamyazeed/lmskin">
       <title lang="EN">LMSkin</title>
       <desc lang="EN">Modern web skin for Lyrion Music Server - faceted Focus filtering, AI playlist studio, listening history and Wrapped stats, streaming-service discovery.</desc>
       <changes lang="EN">See https://github.com/hossamyazeed/lmskin/commits.</changes>
-      <url>https://raw.githubusercontent.com/hossamyazeed/lmskin/main/LMSkin-0.5.7.zip</url>
-      <sha>2d2655d2c15d2f0a872a71272e9ae8cfac9b830e</sha>
+      <url>https://raw.githubusercontent.com/hossamyazeed/lmskin/main/LMSkin-0.5.8.zip</url>
+      <sha>681d919aceab4e10c07eefe7097df3106b262353</sha>
     </plugin>
   </plugins>
   <details>
